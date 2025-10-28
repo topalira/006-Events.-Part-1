@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 01</title>
+</head>
+
+<body>
+    <!-- 1 -->
+    <button id="testBtn1">Test Button1</button>
+
+    <!--2 -->
+    <button onclick="alert('Hello world2')">
+        Test Button2
+    </button>
+
+    <!--3 -->
+    <button id="testBtn3">Test Button3</button>
+
+    <script>
+        /*
+        Задание:
+        Добавьте для кнопки testBtn обработчик на событие click.
+        Обработчик должен выводить на экран сообщение Hello world.
+        Добавьте обработчик тремя разными способами.
+        */
+
+        //1
+        let btn = document.querySelector("#testBtn1");
+        btn.addEventListener("click", handler);
+        function handler() {
+            alert("Hello world1");
+        }
+
+        //3
+        let btn3 = document.querySelector("#testBtn3");
+        btn3.onclick = showMessage;
+        function showMessage() {
+            alert('Hello world3');
+        }
+
+
+    </script>
+</body>
+
+</html>
